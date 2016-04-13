@@ -13,3 +13,5 @@
 [Loadsh doc](https://lodash.com/docs)
 
 [React Boostrap](http://react-bootstrap.github.io/)
+
+[你为什么应该试一试Reflux？](http://www.open-open.com/news/view/e652c6)
