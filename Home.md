@@ -15,3 +15,7 @@
 [React Boostrap](http://react-bootstrap.github.io/)
 
 [你为什么应该试一试Reflux？](http://www.open-open.com/news/view/e652c6)
+
+[Awesome React](https://github.com/enaqx/awesome-react#books)
+
+[10 Best ReactJS Tutorials With Examples](http://noeticforce.com/best-reactjs-tutorials-with-examples)
